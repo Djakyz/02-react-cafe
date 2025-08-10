@@ -4,6 +4,7 @@ import VoteOptions from '../VoteOptions/VoteOptions';
 import VoteStats from '../VoteStats/VoteStats';
 import CafeInfo from '../CafeInfo/CafeInfo';
 import Notification from '../Notification/Notification';
+import css from './App.module.css'
 
 export default function App() {
   const [votes, setVotes] = useState<Votes>({
@@ -27,7 +28,7 @@ export default function App() {
   const positiveRate = totalVotes > 0 ? Math.round((votes.good / totalVotes) * 100) : 0;
 
   return (
-    <div>
+    <div className={css.app}>
       <CafeInfo />
       <VoteOptions
         onVote={handleVote}
