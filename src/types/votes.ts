@@ -1,5 +1,5 @@
 
-export type VoteType = 'good' | 'neutral' | 'bad' | 'clear';
+export type VoteType = 'good' | 'neutral' | 'bad';
 
 export interface Votes {
   good: number;
